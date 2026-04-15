@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>SmartTrip PRO</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<header>
+SMARTTRIP PRO MAX
+</header>
+
+<div class="aviso">
+⚠️ Proyecto escolar - sin pagos ni reservas reales
+</div>
+
+<div class="container">
+
+<input id="searchInput" placeholder="Buscar hotel">
+<input id="priceInput" type="number" placeholder="Precio máximo">
+
+<button onclick="searchHotels()">Buscar</button>
+<button onclick="locateUser()">Cerca de mí</button>
+
+<div id="map"></div>
+
+<h3>❤️ Favoritos</h3>
+<div id="favorites"></div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
